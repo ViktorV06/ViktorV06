@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Viktor 👋
 
-<!--
-**ViktorV06/ViktorV06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering and Automation student at the **Faculty of Technical Sciences (FTN), University of Novi Sad**, Serbia.
 
-Here are some ideas to get you started:
+I'm interested in the space where hardware meets software: digital logic and FPGAs, low-level programming, and modeling and simulation of systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech I work with
+
+- **Languages:** C++, VHDL, x86 Assembly (AT&T syntax)
+- **Hardware & tools:** Intel Quartus, MAX1000 FPGA board, Git
+- **Currently learning:** MATLAB & Simulink, cloud fundamentals (Oracle OCI), cybersecurity basics
+
+## 🚧 Projects
+
+Coming soon. First up: an FPGA project on the MAX1000 board, written in VHDL with testbenches.
+
+## 📜 Certifications
+
+In progress:
+
+- MATLAB Onramp (MathWorks)
+- Introduction to Cybersecurity (Cisco Networking Academy)
+- Oracle Cloud Infrastructure Foundations Associate (Oracle)
+- CS50x: Introduction to Computer Science (Harvard)
+
+## 📫 Contact
+
+- LinkedIn: _add link_
+- Email: _add email_
